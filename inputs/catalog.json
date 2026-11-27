@@ -1,0 +1,37 @@
+{
+  "instruments": {
+    "scanner-2": {
+      "modes": [
+        "wide",
+        "fine"
+      ]
+    },
+    "frame-1": {
+      "modes": [
+        "tensile"
+      ]
+    }
+  },
+  "calibrations": [
+    {
+      "id": "cal-wide",
+      "instrument": "scanner-2",
+      "mode": "wide",
+      "material": "specimen",
+      "valid": [
+        0,
+        20
+      ]
+    },
+    {
+      "id": "cal-pull",
+      "instrument": "frame-1",
+      "mode": "tensile",
+      "material": "specimen",
+      "valid": [
+        0,
+        40
+      ]
+    }
+  ]
+}

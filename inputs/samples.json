@@ -1,0 +1,26 @@
+[
+  {
+    "sample_id": "lot-a",
+    "revision": 1,
+    "kind": "specimen",
+    "quantity": "6",
+    "unit": "g",
+    "parent": null
+  },
+  {
+    "sample_id": "lot-a",
+    "revision": 2,
+    "kind": "specimen",
+    "quantity": "5.5",
+    "unit": "g",
+    "parent": null
+  },
+  {
+    "sample_id": "lot-b",
+    "revision": 1,
+    "kind": "specimen",
+    "quantity": null,
+    "unit": "g",
+    "parent": null
+  }
+]

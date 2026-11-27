@@ -1,0 +1,6 @@
+method tensile(batch: specimen) {
+  split batch as coupon_a 2 g, coupon_b 2 g
+  instrument scan(coupon_b) mode=fine at scan_step
+  consume coupon_a 1.5 g by tensile at pull_step
+  conclude modulus from pull_step, scan_step
+}

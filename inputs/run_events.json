@@ -1,0 +1,43 @@
+{
+  "run_id": "run-17",
+  "method": "base",
+  "events": [
+    {
+      "at": 4,
+      "kind": "start",
+      "sample": "lot-a:1"
+    },
+    {
+      "at": 6,
+      "kind": "accepted",
+      "action_id": "scan-17"
+    },
+    {
+      "at": 8,
+      "kind": "checkpoint",
+      "name": "after-split"
+    },
+    {
+      "at": 10,
+      "kind": "completed",
+      "action_id": "scan-17",
+      "value": "3.2"
+    },
+    {
+      "at": 9,
+      "kind": "accepted",
+      "action_id": "pull-17"
+    },
+    {
+      "at": 10,
+      "kind": "completed",
+      "action_id": "scan-17",
+      "value": "3.2"
+    }
+  ],
+  "signed": {
+    "edition": "ed-17",
+    "method": "base",
+    "sample_revision": 1
+  }
+}
